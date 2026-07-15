@@ -4,7 +4,7 @@ A retrieval-augmented generation (RAG) system for semantic search across
 **20 seminal machine-learning papers** — from *Attention Is All You Need* and
 BERT to diffusion models, LoRA and chain-of-thought prompting.
 
-**▶ Live demo:** _coming soon on Streamlit Community Cloud_
+**▶ Live demo: [ml-classics-rag.streamlit.app](https://ml-classics-rag.streamlit.app/)**
 
 Type a question ("How does multi-head attention work?") and get ranked,
 cited passages from the papers — plus an optional LLM-generated answer
